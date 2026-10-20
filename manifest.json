@@ -8,7 +8,7 @@
   "rootRequired": false,
   "ipkUrl": "https://github.com/iqui27/nuvio-native-legacy/releases/download/v2.0.7/space.nuvio.native.legacy_2.0.7_arm-highcache.ipk",
   "ipkHash": {
-    "sha256": "be11d5b923caf74aa0874b3ce82ca64cd3f8eb7b3c3b6e73b27c413392f26681"
+    "sha256": "8cf1583744b8cec3e7b3d0e6e6d2c6291fb6156178825014b610e06e3dcb880b"
   },
-  "ipkSize": 64510668
+  "ipkSize": 64510704
 }
