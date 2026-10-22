@@ -1,14 +1,14 @@
 {
   "id": "space.nuvio.native.legacy",
   "title": "Nuvio Legacy Native",
-  "version": "2.0.7",
+  "version": "2.0.8",
   "appDescription": "Native C/SDL2/GLES2 port of Nuvio TV for LG webOS.",
   "iconUri": "https://raw.githubusercontent.com/kadhimomar1/nuvio-native-legacy/master/deploy/app/icon.png",
   "sourceUrl": "https://github.com/kadhimomar1/nuvio-native-legacy",
   "rootRequired": false,
-  "ipkUrl": "https://github.com/iqui27/nuvio-native-legacy/releases/download/v2.0.7/space.nuvio.native.legacy_2.0.7_arm-highcache.ipk",
+  "ipkUrl": "https://github.com/iqui27/nuvio-native-legacy/releases/download/v2.0.8/space.nuvio.native.legacy_2.0.8_arm-highcache.ipk",
   "ipkHash": {
-    "sha256": "8cf1583744b8cec3e7b3d0e6e6d2c6291fb6156178825014b610e06e3dcb880b"
+    "sha256": "56580d9065bf72abfe31036ea360a361134c3776693f0786c7c15b22f8a4ea32"
   },
-  "ipkSize": 64510704
+  "ipkSize": 65644724
 }
